@@ -74,6 +74,24 @@
 - 2026-09-16: Released pyfreeproxy v0.5.2 — Perform monthly code maintenance, removed `TrustyTechProxiedSession`, added `HProxyProxiedSession`, fixed several proxy sources, and improved IDE hints.
 
 
+# 💖 Sponsor
+
+<p align="center">
+  <a href="https://www.rapidproxy.io/?ref=harlesu" target="_blank">
+    <img src="./.github/sponsors/rapidproxy.png" alt="RapidProxy - Top-tier Proxy Services Built for Web Scraping" width="600">
+  </a>
+</p>
+
+Free proxies are great for quick tests, but when your scraper needs stability at scale, give **[RapidProxy](https://www.rapidproxy.io/?ref=harlesu)** a try:
+
+- 🌐 **90M+ residential IPs** across **195+ countries**, with flexible geo-targeting
+- 🔄 **Sticky & rotating sessions**: assign a separate session per account for cleaner IP isolation
+- ⚡ **HTTP(S) / SOCKS5** support with high concurrency and **99.99% uptime**
+- ♾️ **Non-expiring traffic**, starting from just **$0.55/GB**
+
+🎁 Use code **`RAPID10`** to get **10% off**. **[Start your free trial →](https://www.rapidproxy.io/?ref=harlesu)**
+
+
 # 📘 Introduction
 
 🌍 FreeProxy continuously discovers, verifies, and updates free proxy lists for HTTP, HTTPS, SOCKS4, and SOCKS5. 
