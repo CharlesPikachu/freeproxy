@@ -78,7 +78,7 @@
 
 <p align="center">
   <a href="https://www.rapidproxy.io/?ref=harlesu" target="_blank">
-    <img src="./.github/sponsors/rapidproxy.png" alt="RapidProxy" width="300">
+    <img src="./.github/sponsors/rapidproxy.png" alt="RapidProxy" width="450">
   </a>
 </p>
 
