@@ -78,18 +78,13 @@
 
 <p align="center">
   <a href="https://www.rapidproxy.io/?ref=harlesu" target="_blank">
-    <img src="./.github/sponsors/rapidproxy.png" alt="RapidProxy - Top-tier Proxy Services Built for Web Scraping" width="600">
+    <img src="./.github/sponsors/rapidproxy.png" alt="RapidProxy" width="600">
   </a>
 </p>
 
-Free proxies are great for quick tests, but when your scraper needs stability at scale, give **[RapidProxy](https://www.rapidproxy.io/?ref=harlesu)** a try:
+RapidProxy provides 90M+ residential IPs across 195+ countries, with sticky and rotating sessions, HTTP(S)/SOCKS5 and high concurrency. Assign a separate session per account for cleaner IP isolation. Traffic never expires, with flexible geo-targeting and 99.99% uptime.
 
-- 🌐 **90M+ residential IPs** across **195+ countries**, with flexible geo-targeting
-- 🔄 **Sticky & rotating sessions**: assign a separate session per account for cleaner IP isolation
-- ⚡ **HTTP(S) / SOCKS5** support with high concurrency and **99.99% uptime**
-- ♾️ **Non-expiring traffic**, starting from just **$0.55/GB**
-
-🎁 Use code **`RAPID10`** to get **10% off**. **[Start your free trial →](https://www.rapidproxy.io/?ref=harlesu)**
+Get 10% off with code RAPID10 — [Try RapidProxy →](https://www.rapidproxy.io/?ref=harlesu)
 
 
 # 📘 Introduction
