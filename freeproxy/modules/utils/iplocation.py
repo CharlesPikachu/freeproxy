@@ -6,6 +6,7 @@ Author:
 WeChat Official Account (微信公众号):
     Charles的皮卡丘
 '''
+import os
 import random
 import requests
 
@@ -86,9 +87,18 @@ class IPLocater:
             try: (resp := requests.get(f'https://api.i.pn/json/{ip}', headers=IPLocater.DEFAULT_HEADERS, timeout=10)).raise_for_status(); country_code = str(resp.json()['countryCode']).upper()
             except Exception: country_code = ""
             return country_code
+        # https://api.ip2location.io/?ip={ip}
+        def api15_func(ip: str) -> str:
+            try:
+                params = {'ip': ip}
+                if api_key := os.environ.get('IP2LOCATION_API_KEY'): params['key'] = api_key
+                (resp := requests.get('https://api.ip2location.io/', params=params, headers=IPLocater.DEFAULT_HEADERS, timeout=10)).raise_for_status()
+                country_code = str(resp.json()['country_code']).upper()
+            except Exception: country_code = ""
+            return country_code
         # random select one api to locate
         for _ in range(10):
-            country_code = random.choice([api1_func, api2_func, api3_func, api4_func, api5_func, api6_func, api7_func, api8_func, api9_func, api10_func, api11_func, api12_func, api13_func, api14_func])(ip=ip)
+            country_code = random.choice([api1_func, api2_func, api3_func, api4_func, api5_func, api6_func, api7_func, api8_func, api9_func, api10_func, api11_func, api12_func, api13_func, api14_func, api15_func])(ip=ip)
             if country_code: return country_code
         # too many tries, return ""
         return ""
